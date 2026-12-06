@@ -49,7 +49,7 @@ class HelpButtonView(discord.ui.View):
     async def example_log(self, interaction: discord.Interaction, button: discord.ui.Button):
         embed_log = discord.Embed(
             description=(
-                "✏️ **Message edited in** <#000000000000000000> • <t:1730000000:f>\n\n"
+                "✏️ **Message edited in** `#example-channel` • <t:1730000000:f>\n\n"
                 "**Before**\n> Hello everyone!\n\n"
                 "**After**\n> Hello everyone!! 😄\n\n"
                 "Message ID: `example-message-id` • "
