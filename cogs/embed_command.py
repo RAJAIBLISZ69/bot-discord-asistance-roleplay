@@ -5,7 +5,11 @@ from datetime import datetime
 import re
 import os
 
-ALLOWED_ROLES = {1310533336657039432}
+ALLOWED_ROLES = {
+    int(value.strip())
+    for value in os.getenv("EMBED_ALLOWED_ROLE_IDS", "").split(",")
+    if value.strip().isdigit()
+}
 LOG_CHANNEL_ID = int(os.getenv("LOG_CHANNEL_ID", "0"))
 
 
