@@ -74,24 +74,13 @@ python -m pip install -r requirements.txt
 
 ### 4. Configure environment variables
 
-Create a `.env` file in the repository root:
+Copy the example environment file and edit it with your Discord server values:
 
-```env
-DISCORD_TOKEN=your_bot_token
-
-LOG_CHANNEL_ID=your_log_channel_id
-
-STAFF_ROLE_ID=your_staff_role_id
-STAFF_ROLE_ID_2=your_second_staff_role_id
-STAFF_ROLE_ID_3=your_support_role_id
-
-APPROACH_CATEGORY_ID=your_ticket_category_id
-CATEGORY_ID_2=your_secondary_category_id
-
-ALLOWED_ROLE_ID=your_allowed_role_id
+```bash
+cp .env.example .env
 ```
 
-Replace every placeholder with the corresponding ID from your Discord server.
+Open `.env` and replace the placeholders with your actual bot token and Discord IDs.
 
 > **Important:** Some modules may still contain server-specific role, channel, or user IDs directly in the source code. Review those values before deploying the bot to a different server.
 
