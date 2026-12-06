@@ -1,8 +1,13 @@
+import os
 import discord
 from discord import app_commands
 from discord.ext import commands
 
-ALLOWED_USER_IDS = {801524743118651393}  # ID kamu sendiri
+ALLOWED_USER_IDS = {
+    int(value.strip())
+    for value in os.getenv("CLEAR_ALLOWED_USER_IDS", "").split(",")
+    if value.strip().isdigit()
+}
 
 class ClearCommand(commands.Cog):
     def __init__(self, bot):
