@@ -19,6 +19,10 @@ class ClearCommand(commands.Cog):
             await interaction.response.send_message("❌ Kamu gak punya izin buat pake command ini.", ephemeral=True)
             return
 
+        if not interaction.guild or not interaction.user.guild_permissions.administrator:
+            await interaction.response.send_message("❌ Command ini hanya bisa digunakan oleh administrator server.", ephemeral=True)
+            return
+
         guild = interaction.guild
         if not guild:
             await interaction.response.send_message("Command ini hanya bisa digunakan di server.", ephemeral=True)
