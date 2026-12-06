@@ -170,6 +170,10 @@ Questions, feedback, or want to connect with the community?
 
 This project is licensed under the **MIT License**. See [LICENSE](LICENSE) for details.
 
+<p align="center">
+  <img src="assets/ds.jpeg" alt="Dirty Sixtys" width="320">
+</p>
+
 ---
 
 <p align="center">
