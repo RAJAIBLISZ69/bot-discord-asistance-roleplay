@@ -1,0 +1,27 @@
+import discord
+from discord import app_commands
+from discord.ext import commands
+
+ALLOWED_USER_IDS = {801524743118651393}  # ID kamu sendiri
+
+class ClearCommand(commands.Cog):
+    def __init__(self, bot):
+        self.bot = bot
+
+    @app_commands.command(name="clear", description="Hapus semua slash command di guild ini (admin only)")
+    async def clear(self, interaction: discord.Interaction):
+        if interaction.user.id not in ALLOWED_USER_IDS:
+            await interaction.response.send_message("❌ Kamu gak punya izin buat pake command ini.", ephemeral=True)
+            return
+
+        guild = interaction.guild
+        if not guild:
+            await interaction.response.send_message("Command ini hanya bisa digunakan di server.", ephemeral=True)
+            return
+
+        self.bot.tree.clear_commands(guild=guild)
+        await self.bot.tree.sync(guild=guild)
+        await interaction.response.send_message("✅ Semua slash command berhasil dihapus dari guild ini.", ephemeral=True)
+
+async def setup(bot):
+    await bot.add_cog(ClearCommand(bot))
