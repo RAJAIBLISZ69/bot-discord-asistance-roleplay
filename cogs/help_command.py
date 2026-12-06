@@ -3,8 +3,6 @@ from discord import app_commands
 from discord.ext import commands
 from datetime import datetime
 
-ALLOWED_ROLES = {1312019524555640862}
-
 # 🎛️ View tombol interaktif
 class HelpButtonView(discord.ui.View):
     def __init__(self, bot):
@@ -51,11 +49,11 @@ class HelpButtonView(discord.ui.View):
     async def example_log(self, interaction: discord.Interaction, button: discord.ui.Button):
         embed_log = discord.Embed(
             description=(
-                "✏️ **Message edited in** <#123456789012345678> • <t:1730000000:f>\n\n"
+                "✏️ **Message edited in** <#000000000000000000> • <t:1730000000:f>\n\n"
                 "**Before**\n> Hello everyone!\n\n"
                 "**After**\n> Hello everyone!! 😄\n\n"
-                "[Message ID: 123456789012345678](https://discord.com/channels/123/456/789) • "
-                "[User ID: 987654321098765432](https://discord.com/users/987654321098765432)"
+                "Message ID: `example-message-id` • "
+                "User ID: `example-user-id`"
             ),
             color=discord.Color.from_str("#3b82f6"),
             timestamp=datetime.now()
