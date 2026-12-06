@@ -1,40 +1,7 @@
 {
-    "warehouse_data": {
-        "MONEY": {
-            "GREEN MONEY": 0,
-            "RED MONEY": 14544
-        },
-        "DRUGS": {
-            "CANABIS": 0,
-            "SEED CANABIS": 0,
-            "MARIJUANA": 0,
-            "OPIUM": 191,
-            "COCAINE": 187,
-            "JOINT": 0
-        },
-        "WEAPON": {
-            "SLC": 0,
-            "DE": 0,
-            "SG": 0,
-            "AK47": 0,
-            "RIFLE": 2,
-            "SNIPER": 0
-        },
-        "CLIP": {
-            "PISTOL CLIP": 42,
-            "SHOTGUN CLIP": 92,
-            "AR CLIP": 0,
-            "SNIPER CLIP": 15
-        },
-        "OTHER": {
-            "METAL": 0,
-            "MATERIAL": 0,
-            "GUM": 300,
-            "COCA": 0
-        }
-    },
-    "last_updated_by": "jehahahan",
-    "last_updated_at": "27/07/26 00:48:50",
-    "message_id": 1425536100155523084,
-    "channel_id": 1311693791908073512
+  "warehouse_data": {},
+  "last_updated_by": null,
+  "last_updated_at": null,
+  "message_id": null,
+  "channel_id": null
 }
