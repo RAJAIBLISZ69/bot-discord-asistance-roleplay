@@ -9,9 +9,17 @@ from discord.ext import commands
 
 
 WAREHOUSE_FILE = "warehouse_data.json"
-ALLOWED_ROLES = {1310533336657039432, 1311730482710315103}
-TAG_ROLE_ID = 1312019524555640862
-UPDATE_CHANNEL_ID = 1311693727747543083
+def env_id_set(name: str):
+    return {
+        int(value.strip())
+        for value in os.getenv(name, "").split(",")
+        if value.strip().isdigit()
+    }
+
+
+ALLOWED_ROLES = env_id_set("WAREHOUSE_ALLOWED_ROLE_IDS")
+TAG_ROLE_ID = int(os.getenv("WAREHOUSE_TAG_ROLE_ID", "0"))
+UPDATE_CHANNEL_ID = int(os.getenv("WAREHOUSE_UPDATE_CHANNEL_ID", "0"))
 WIB = timezone(timedelta(hours=7))
 
 
