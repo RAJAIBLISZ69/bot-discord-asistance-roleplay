@@ -1,8 +1,8 @@
+# Dirty Sixtys — Discord Roleplay Assistant
+
 <p align="center">
   <img src="assets/logo/ds-removebg-preview.png" alt="Dirty Sixtys Logo" width="220">
 </p>
-
-# Dirty Sixtys — Discord Roleplay Assistant
 
 A Python-powered Discord bot built to support the day-to-day operations of GTA Roleplay communities.
 
